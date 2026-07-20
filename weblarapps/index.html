@@ -30,19 +30,20 @@
     overflow-x: hidden;
   }
   a { color: inherit; text-decoration: none; }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 0 40px; }
 
   /* ===== SETA PRA URL BAR (assinatura) ===== */
   .url-callout {
     position: relative;
-    padding: 20px 24px 0;
-    max-width: 1080px;
+    padding: 20px 40px 0;
+    max-width: 1280px;
     margin: 0 auto;
   }
   .url-callout-inner {
     display: inline-flex;
     align-items: flex-start;
     gap: 12px;
+    margin-left: clamp(120px, 26vw, 360px);
     animation: floatArrow 2.6s ease-in-out infinite;
   }
   .url-arrow {
